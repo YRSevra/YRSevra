@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 36" width="600" height="36" role="img" aria-labelledby="typing-title">
+  <title id="typing-title">Multi-Agent AI Workflows, LLM Evaluation, and Python Automation</title>
+  <defs>
+    <clipPath id="typing-clip">
+      <rect x="54" y="4" width="440" height="28">
+        <animate
+          attributeName="width"
+          dur="12s"
+          repeatCount="indefinite"
+          keyTimes="0;0.23;0.30;0.33;0.41;0.56;0.63;0.66;0.74;0.89;0.94;1"
+          values="440;440;0;0;440;440;0;0;440;440;0;440" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Midnight Pill Frame (high contrast on both GitHub Dark & Light) -->
+  <rect x="6" y="2" width="588" height="32" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+
+  <!-- Static Terminal Prefix -->
+  <text x="24" y="22.5" fill="#22D3EE" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">›_</text>
+
+  <!-- Animated Cycling Taglines (Phrase 1 starts 100% visible at t=0) -->
+  <g clip-path="url(#typing-clip)" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#E2E8F0">
+    <text x="54" y="22.5" opacity="1">
+      Multi-Agent AI Workflows &amp; Backend Systems
+      <animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" keyTimes="0;0.31;0.94;1" values="1;0;1;1" />
+    </text>
+    <text x="54" y="22.5" opacity="0">
+      LLM Evaluation • RLHF • Prompt Engineering
+      <animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" keyTimes="0;0.32;0.64;1" values="0;1;0;0" />
+    </text>
+    <text x="54" y="22.5" opacity="0">
+      Python Automation &amp; Developer Tooling
+      <animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" keyTimes="0;0.65;0.94;1" values="0;1;0;0" />
+    </text>
+  </g>
+
+  <!-- Subtle Right Status Pulse -->
+  <circle cx="572" cy="18" r="3.2" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite" />
+  </circle>
+</svg>
